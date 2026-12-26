@@ -38,6 +38,7 @@ with practical electronic system implementation.
 | No. | Project | Key Concepts | Documentation |
 |:---:|---|---|---|
 | 01 | Ramp Waveform Generator | Op-Amp Integrator, Schmitt Trigger, Relaxation Oscillator | [View Project](./01-Ramp-Waveform-Generator/) |
+| 02 | Differential Converter & PWM Modulator | Differential Signals, PWM, RC Filtering | [View Project](./02-Differential-Converter-and-PWM-Modulator/) |
 
 Additional projects will be added as the portfolio develops.
 
