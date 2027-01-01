@@ -237,7 +237,7 @@ $$
 Expressed as a percentage:
 
 $$
-D_{\%} = \frac{T_{ON}}{T}\times100
+D_{\mathrm{percent}} = \frac{T_{ON}}{T} \times 100
 $$
 
 ### Differential Load Voltage
