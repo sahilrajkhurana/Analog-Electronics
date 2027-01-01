@@ -39,6 +39,7 @@ with practical electronic system implementation.
 |:---:|---|---|---|
 | 01 | Ramp Waveform Generator | Op-Amp Integrator, Schmitt Trigger, Relaxation Oscillator | [View Project](./01-Ramp-Waveform-Generator/) |
 | 02 | Differential Converter & PWM Modulator | Differential Signals, PWM, RC Filtering | [View Project](./02-Differential-Converter-and-PWM-Modulator/) |
+| 03 | H-Bridge Driver & Class-D Amplifier | BJT Switching, CMOS Drivers, Power Electronics, System Integration | [View Project](./03-H-Bridge-Driver-and-Class-D-Amplifier/) |
 
 Additional projects will be added as the portfolio develops.
 
